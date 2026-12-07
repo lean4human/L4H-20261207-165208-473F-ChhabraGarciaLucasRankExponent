@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For every prime p and all positive integers n and k, do there exist integers P and Q such that the Lucas sequence U has rank n modulo p and the p-adic valuation of Uₙ equals k? [1]",
+      "id": "source-claim",
+      "lean_fragment": "∀ p n k : ℕ, p.Prime → 1 ≤ n → 1 ≤ k →",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-7514ac4445724c189abef5c34c16f36399d5a98e",
+  "reading": {
+    "en": {
+      "contribution": "For every prime p and all positive integers n and k, do there exist integers P and Q such that the Lucas sequence U has rank n modulo p and the p-adic valuation of Uₙ equals k? [1]",
+      "credit": "Chhabra and Garcia posed Problem 8.5. The trureturing formalization refutes the universal statement using (p,n,k) = (5,5,2).",
+      "motivation": "Decides whether unrestricted rank and valuation prescription can be used in the authors’ proposed construction of dimension-two realizable semigroups.",
+      "statement": "For every prime p and all positive integers n and k, do there exist integers P and Q such that the Lucas sequence U has rank n modulo p and the p-adic valuation of Uₙ equals k? [1]",
+      "title": "Can a Lucas sequence realize every prescribed prime, rank and exponent? (Chhabra–Garcia, Problem 8.5)"
+    },
+    "zh": {
+      "contribution": "给定任意素数 p 及任意正整数 n、k，是否总存在整数 P、Q，使卢卡斯数列 U 模 p 的秩为 n，且 Uₙ 的 p 进赋值恰为 k？[1]",
+      "credit": "问题 8.5 由 Chhabra 和 Garcia 提出。trureturing 的形式化使用 (p,n,k) = (5,5,2) 否定了全称命题。",
+      "motivation": "判定作者提出的二维可实现半群构造能否自由指定秩和赋值。",
+      "statement": "给定任意素数 p 及任意正整数 n、k，是否总存在整数 P、Q，使卢卡斯数列 U 模 p 的秩为 n，且 Uₙ 的 p 进赋值恰为 k？[1]",
+      "title": "卢卡斯数列能否实现任意指定的素数、秩和赋值？（Chhabra–Garcia 问题 8.5）"
+    }
+  },
+  "repository": "lean4human/L4H-20261207-165208-473F-ChhabraGarciaLucasRankExponent",
+  "review_scope": {
+    "boundary_cases": "The rank definition includes index 2 and excludes 0 and 1, even when the requested n is 1. Vanishing Uₙ cannot have finite exponent. Zero and negative coefficients are permitted.",
+    "correspondence": {
+      "conclusion": "For every eligible triple the proposed positive assertion requires both coefficients, the exact least index and the exact finite valuation simultaneously. Its negation answers the source question in the negative.",
+      "correspondence": "topicLucasTerm gives initial values 0 and 1 and the integer recurrence P U(j+1) − Q U(j). IsLeast selects the first divisible term among indices at least two. padicValInt is the finite valuation. For every eligible triple the proposed positive assertion requires both coefficients, the exact least index and the exact finite valuation simultaneously. Its negation answers the source question in the negative.",
+      "definitions": "topicLucasTerm gives initial values 0 and 1 and the integer recurrence P U(j+1) − Q U(j). IsLeast selects the first divisible term among indices at least two. padicValInt is the finite valuation.",
+      "hypotheses": "p,n,k are natural numbers with p prime and n,k positive. P,Q are existentially quantified integers. The index j is natural.",
+      "reviewer": "site-review-WilEVpJ9peFc_N2UdJLryjTvhZ--6xmpotUkqQar-5Q",
+      "scope": "§8, Problem 8.5, p. 15. Recurrence (2.1) and the rank definition in §4. Chhabra and Garcia posed Problem 8.5. The trureturing formalization refutes the universal statement using (p,n,k) = (5,5,2).",
+      "source_statement": "For every prime p and all positive integers n and k, do there exist integers P and Q such that the Lucas sequence U has rank n modulo p and the p-adic valuation of Uₙ equals k? [1]"
+    },
+    "dependencies": "The static target uses the integer Lucas recurrence and Mathlib.NumberTheory.Padics.PadicVal.Basic. The trureturing refutation is evidence for a separate submission.",
+    "domains": "p,n,k are natural numbers with p prime and n,k positive. P,Q are existentially quantified integers. The index j is natural.",
+    "nonvacuity": "For P=1, Q=−1 the sequence starts 0,1,1,2,3,5. The triple (5,5,1) is attained and tests the least-index and valuation conventions.",
+    "preparer": "site-publication-7514ac4445724c189abef5c34c16f36399d5a98e",
+    "reviewer": "site-review-WilEVpJ9peFc_N2UdJLryjTvhZ--6xmpotUkqQar-5Q",
+    "source_sha256": "eff0801f45f76ff1491e926c398b14fa39df5839e9f0990a4d430df7f55c9eea",
+    "target_digest": "072ea9fdbb038fc2913df5c0cb793ebc57d0514a33e30851d6472da9d6fac8ff"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Arsh Chhabra",
+      "Stephan Ramon Garcia"
+    ],
+    "locator": "§8, Problem 8.5, p. 15. Recurrence (2.1) and the rank definition in §4.",
+    "path": "README.md",
+    "prior_credit": "Chhabra and Garcia posed Problem 8.5. The trureturing formalization refutes the universal statement using (p,n,k) = (5,5,2).",
+    "revision": "7514ac4445724c189abef5c34c16f36399d5a98e",
+    "sha256": "eff0801f45f76ff1491e926c398b14fa39df5839e9f0990a4d430df7f55c9eea"
+  },
+  "source_digest": "eff0801f45f76ff1491e926c398b14fa39df5839e9f0990a4d430df7f55c9eea",
+  "sources": {
+    "README.md": {
+      "sha256": "eff0801f45f76ff1491e926c398b14fa39df5839e9f0990a4d430df7f55c9eea"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.NumberTheory.Padics.PadicVal.Basic\n\ndef topicLucasTerm (P Q : ℤ) : ℕ → ℤ\n  | 0 => 0\n  | 1 => 1\n  | n + 2 => P * topicLucasTerm P Q (n + 1) - Q * topicLucasTerm P Q n\n\ndef wishpool_target_prop : Prop :=\n  ∀ p n k : ℕ, p.Prime → 1 ≤ n → 1 ≤ k →\n    ∃ P Q : ℤ,\n      IsLeast {j : ℕ | 2 ≤ j ∧ (p : ℤ) ∣ topicLucasTerm P Q j} n ∧\n      topicLucasTerm P Q n ≠ 0 ∧ padicValInt p (topicLucasTerm P Q n) = k\n",
+    "state": "preparing",
+    "target_digest": "072ea9fdbb038fc2913df5c0cb793ebc57d0514a33e30851d6472da9d6fac8ff"
+  },
+  "target_id": "proposition"
+}

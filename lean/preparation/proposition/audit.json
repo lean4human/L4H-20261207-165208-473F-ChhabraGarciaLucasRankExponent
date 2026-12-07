@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The rank definition includes index 2 and excludes 0 and 1, even when the requested n is 1. Vanishing Uₙ cannot have finite exponent. Zero and negative coefficients are permitted.",
+      "clause": "source-claim",
+      "conclusion": "For every eligible triple the proposed positive assertion requires both coefficients, the exact least index and the exact finite valuation simultaneously. Its negation answers the source question in the negative.",
+      "definitions": "topicLucasTerm gives initial values 0 and 1 and the integer recurrence P U(j+1) − Q U(j). IsLeast selects the first divisible term among indices at least two. padicValInt is the finite valuation.",
+      "dependencies": "The static target uses the integer Lucas recurrence and Mathlib.NumberTheory.Padics.PadicVal.Basic. The trureturing refutation is evidence for a separate submission.",
+      "hypotheses": "p,n,k are natural numbers with p prime and n,k positive. P,Q are existentially quantified integers. The index j is natural.",
+      "nonvacuity": "For P=1, Q=−1 the sequence starts 0,1,1,2,3,5. The triple (5,5,1) is attained and tests the least-index and valuation conventions.",
+      "quantifiers": "p,n,k are natural numbers with p prime and n,k positive. P,Q are existentially quantified integers. The index j is natural.",
+      "scope_and_credit": "Chhabra and Garcia posed Problem 8.5. The trureturing formalization refutes the universal statement using (p,n,k) = (5,5,2).",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4ab2860598bfebf2e3076b00bc86853686064280ccbfa7ccff509e7def9f5cdf",
+  "repository": "lean4human/L4H-20261207-165208-473F-ChhabraGarciaLucasRankExponent",
+  "reviewer_operation": "site-review-WilEVpJ9peFc_N2UdJLryjTvhZ--6xmpotUkqQar-5Q",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "§8, Problem 8.5, p. 15. Recurrence (2.1) and the rank definition in §4. For every eligible triple the proposed positive assertion requires both coefficients, the exact least index and the exact finite valuation simultaneously. Its negation answers the source question in the negative. topicLucasTerm gives initial values 0 and 1 and the integer recurrence P U(j+1) − Q U(j). IsLeast selects the first divisible term among indices at least two. padicValInt is the finite valuation.",
+  "source_digest": "eff0801f45f76ff1491e926c398b14fa39df5839e9f0990a4d430df7f55c9eea",
+  "target_id": "proposition"
+}
