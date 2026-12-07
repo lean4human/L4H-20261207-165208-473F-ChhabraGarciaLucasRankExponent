@@ -9,5 +9,34 @@
   "harness_revision": "b8483ecf90939dddd5500b13a3a2fc55d423f7f0",
   "repository": "lean4human/L4H-20261207-165208-473F-ChhabraGarciaLucasRankExponent",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every prime p and all positive integers n and k, do there exist integers P and Q such that the Lucas sequence U has rank n modulo p and the p-adic valuation of Uₙ equals k? [1]",
+          "title": "Can a Lucas sequence realize every prescribed prime, rank and exponent? (Chhabra–Garcia, Problem 8.5)",
+          "value": "Decides whether unrestricted rank and valuation prescription can be used in the authors’ proposed construction of dimension-two realizable semigroups."
+        },
+        "zh": {
+          "statement": "给定任意素数 p 及任意正整数 n、k，是否总存在整数 P、Q，使卢卡斯数列 U 模 p 的秩为 n，且 Uₙ 的 p 进赋值恰为 k？[1]",
+          "title": "卢卡斯数列能否实现任意指定的素数、秩和赋值？（Chhabra–Garcia 问题 8.5）",
+          "value": "判定作者提出的二维可实现半群构造能否自由指定秩和赋值。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Arsh Chhabra",
+          "Stephan Ramon Garcia"
+        ],
+        "locator": "§8, Problem 8.5, p. 15. Recurrence (2.1) and the rank definition in §4.",
+        "path": "README.md",
+        "prior_credit": "Chhabra and Garcia posed Problem 8.5. The trureturing formalization refutes the universal statement using (p,n,k) = (5,5,2).",
+        "revision": "7514ac4445724c189abef5c34c16f36399d5a98e",
+        "sha256": "eff0801f45f76ff1491e926c398b14fa39df5839e9f0990a4d430df7f55c9eea"
+      },
+      "state": "preparing",
+      "target_digest": "072ea9fdbb038fc2913df5c0cb793ebc57d0514a33e30851d6472da9d6fac8ff"
+    }
+  }
 }
